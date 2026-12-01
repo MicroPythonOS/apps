@@ -193,12 +193,12 @@
   "download_url": "https://apps.micropythonos.com/apps/com.micropythonos.draw/mpks/com.micropythonos.draw_0.3.2.mpk"
 }
 ,{
-  "name": "Duke Nukem 3D",
+  "name": "Duke Nukem 3D (GRP launcher)",
   "publisher": "MicroPythonOS",
   "short_description": "Legendary 3D shooter",
   "long_description": "Plays Duke Nukem 3D .grp files from internal storage or SD card. Place them in /roms/duke3d/. Uses ducalex's retro-go port. Supports zipped grp files too.",
   "fullname": "com.micropythonos.duke_launcher",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "category": "game",
   "activities": [
     {
@@ -212,8 +212,8 @@
       ]
     }
   ],
-  "icon_url": "https://apps.micropythonos.com/apps/com.micropythonos.duke_launcher/icons/com.micropythonos.duke_launcher_0.5.1_64x64.png",
-  "download_url": "https://apps.micropythonos.com/apps/com.micropythonos.duke_launcher/mpks/com.micropythonos.duke_launcher_0.5.1.mpk"
+  "icon_url": "https://apps.micropythonos.com/apps/com.micropythonos.duke_launcher/icons/com.micropythonos.duke_launcher_0.5.2_64x64.png",
+  "download_url": "https://apps.micropythonos.com/apps/com.micropythonos.duke_launcher/mpks/com.micropythonos.duke_launcher_0.5.2.mpk"
 }
 ,{
   "name": "ESPNowChat",
@@ -1058,5 +1058,28 @@
   ],
   "icon_url": "https://apps.micropythonos.com/apps/com.micropythonos.duke3d/icons/com.micropythonos.duke3d_0.1.1_64x64.png",
   "download_url": "https://apps.micropythonos.com/apps/com.micropythonos.duke3d/mpks/com.micropythonos.duke3d_0.1.1.mpk"
+}
+,{
+  "name": "Doom (WAD launcher)",
+  "publisher": "MicroPythonOS",
+  "short_description": "Legendary 3D shooter",
+  "long_description": "Plays Doom 1, 2 and modded .wad files from internal storage or SD card. Place them in /roms/doom/. Uses ducalex's retro-go port of PrBoom. Supports zipped wad files too.",
+  "fullname": "com.micropythonos.doom_launcher",
+  "version": "0.6.2",
+  "category": "game",
+  "activities": [
+    {
+      "entrypoint": "doom_launcher.py",
+      "classname": "DoomLauncher",
+      "intent_filters": [
+        {
+          "action": "main",
+          "category": "launcher"
+        }
+      ]
+    }
+  ],
+  "icon_url": "https://apps.micropythonos.com/apps/com.micropythonos.doom_launcher/icons/com.micropythonos.doom_launcher_0.6.2_64x64.png",
+  "download_url": "https://apps.micropythonos.com/apps/com.micropythonos.doom_launcher/mpks/com.micropythonos.doom_launcher_0.6.2.mpk"
 }
 ]
