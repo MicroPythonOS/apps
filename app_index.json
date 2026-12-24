@@ -1082,4 +1082,27 @@
   "icon_url": "https://apps.micropythonos.com/apps/com.micropythonos.doom_launcher/icons/com.micropythonos.doom_launcher_0.6.2_64x64.png",
   "download_url": "https://apps.micropythonos.com/apps/com.micropythonos.doom_launcher/mpks/com.micropythonos.doom_launcher_0.6.2.mpk"
 }
+,{
+  "name": "Piggy Clock",
+  "publisher": "Lightning Piggy",
+  "short_description": "An LED alarm clock with optional Bitcoin block height.",
+  "long_description": "A seven-segment bedside display with selectable colours, dim mode and four alarm sounds. Keep the clock open for the alarm to ring.",
+  "fullname": "com.lightningpiggy.clock",
+  "version": "1.3.0",
+  "category": "utility",
+  "activities": [
+    {
+      "entrypoint": "assets/piggy_clock.py",
+      "classname": "PiggyClock",
+      "intent_filters": [
+        {
+          "action": "main",
+          "category": "launcher"
+        }
+      ]
+    }
+  ],
+  "icon_url": "https://apps.micropythonos.com/apps/com.lightningpiggy.clock/icons/com.lightningpiggy.clock_1.3.0_64x64.png",
+  "download_url": "https://apps.micropythonos.com/apps/com.lightningpiggy.clock/mpks/com.lightningpiggy.clock_1.3.0.mpk"
+}
 ]
